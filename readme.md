@@ -1,6 +1,6 @@
 # CorujaTeca — Sistema de Gerenciamento de Biblioteca Física
 
-O **CorujaTeca** é um sistema web responsivo para gerenciar bibliotecas físicas escolares. Ele organiza o acervo, controla empréstimos e devoluções, acompanha multas e suspensões e permite que frequentadores consultem o acervo e acompanhem seus próprios empréstimos.
+O **CorujaTeca** é um sistema web responsivo para gerenciar bibliotecas físicas. Ele organiza o acervo, controla empréstimos e devoluções, acompanha multas e suspensões e permite que frequentadores consultem o acervo e acompanhem seus próprios empréstimos.
 
 Desenvolvido com **Next.js**, o projeto utiliza uma arquitetura híbrida (full-stack) que integra interface e regras de negócio no mesmo ecossistema, separando a camada de apresentação das rotas de API e serviços de dados. Foi criado como trabalho de conclusão do curso Técnico em Desenvolvimento de Sistemas do SENAI Zerbini.
 
